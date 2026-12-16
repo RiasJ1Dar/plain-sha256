@@ -1,0 +1,20 @@
+[package]
+name = "plain-sha256"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "SHA-256 (FIPS 180-4) in safe Rust with no dependencies: no_std, no alloc required, streaming, and a hex digest without a String."
+repository = "https://github.com/RiasJ1Dar/plain-sha256"
+documentation = "https://docs.rs/plain-sha256"
+readme = "README.en.md"
+keywords = ["sha256", "hash", "no_std", "checksum", "crypto"]
+categories = ["cryptography", "no-std", "no-std::no-alloc"]
+include = ["src/**/*", "README.en.md", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "CHANGELOG.md"]
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dependencies]
